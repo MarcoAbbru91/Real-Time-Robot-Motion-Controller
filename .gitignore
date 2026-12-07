@@ -1,0 +1,7 @@
+# Build output (objects, dependency files, executables)
+build/Core/
+
+# Compiled files outside build/
+*.o
+*.d
+*.a
