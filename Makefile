@@ -9,13 +9,14 @@ CXX = g++
 
 # Include directories
 INCLUDES = -Iinclude \
+		   -ICore/Robot \
+		   -ICore/RTOS \
 		   -ICore/Middleware/FreeRTOS \
            -ICore/Middleware/FreeRTOS/Source/include \
            -ICore/Middleware/FreeRTOS/Source/portable/MSVC-MingW
 
 # Compiler flags
-#   -MMD -MP: emit .d files so objects are rebuilt when a header they
-#             include (e.g. FreeRTOSConfig.h) changes.
+#   -MMD -MP: emit .d files so objects are rebuilt when a header they include (e.g. FreeRTOSConfig.h) changes
 DEPFLAGS = -MMD -MP
 CFLAGS   = -std=c11 -Wall -Wextra -g $(DEPFLAGS) $(INCLUDES)
 CXXFLAGS = -std=c++17 -Wall -Wextra -g $(DEPFLAGS) $(INCLUDES)
@@ -25,6 +26,7 @@ LDLIBS   = -lwinmm
 
 # Source files
 CPP_SRCS  = $(wildcard Core/App/*.cpp)
+CPP_SRCS += $(wildcard Core/Robot/*.cpp)
 
 C_SRCS  = $(wildcard Core/App/*.c)
 C_SRCS += $(wildcard Core/RTOS/*.c)
