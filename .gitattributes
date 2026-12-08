@@ -1,3 +1,7 @@
 *.c linguist-detectable=false
 *.cpp linguist-detectable=true
-*.python linguist-detectable=true
+*.h linguist-language=C++
+*.py linguist-detectable=true
+
+ # Third-party code: exclude it
+Core/Middleware/** linguist-vendored
