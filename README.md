@@ -1,7 +1,7 @@
 # Real-Time-Robot-Motion-Controller
 **Goal of this project**
 
-Implementing a real-time differential-drive robot controller with modern C++ and FreeRTOS. Features PID motor control, trajectory tracking, robot simulation, and Python-based visualization, with a modular architecture designed for future hardware integration.
+Implementing a real-time differential-drive robot controller with modern C++ and FreeRTOS. Features PID motor control, trajectory tracking, robot simulation, and Python-based visualization.
 
 
 ## 🚀 Planned Roadmap
@@ -11,4 +11,4 @@ Implementing a real-time differential-drive robot controller with modern C++ and
 - [ ] **3. PC Simulation & Testing** – Validate robot behavior and control algorithms.
 - [ ] **4. Python GUI** – Visualize robot motion and trajectory tracking.
 - [ ] **5. FreeRTOS Integration** – Deploy C++ controllers on STM32 and connect to the PC simulator.
-- [ ] **6. Hardware Integration (possibly in future)** – Replace simulated motors and encoders with real hardware.
+- [ ] **6. Hardware Integration (future activity, after getting simulation work)** – Replace simulated motors and encoders with real hardware.
